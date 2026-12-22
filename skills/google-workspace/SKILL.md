@@ -1,6 +1,6 @@
 ---
 name: google-workspace
-description: Use for any Google Workspace or Google account task through the profile-aware `gw` CLI - Gmail (read, search, triage, label, draft, send, reply, forward), Google Calendar (agenda, events, availability, invites), Google Tasks, Google Drive, Docs, Sheets, Slides, Forms, Google Chat, Google Keep, Contacts, and Workspace Admin. Also use when the request involves multiple Google accounts, choosing between personal and work mail, switching Google identities, listing configured accounts, or authenticating a Google account. Triggers include "my email", "my inbox", "unread mail", "check my calendar", "what is on my schedule", "book a meeting", "send an email", "draft a reply", "my tasks", "my Drive files", "share a doc", "which Google accounts do I have".
+description: Use for any Google Workspace or Google account task through the `gw` CLI, such as email (Gmail), calendar, schedule and meetings, Tasks, Drive files, Docs, Sheets, Slides, Forms, Chat, Keep, Contacts or Workspace Admin, and for listing, authenticating, switching or choosing between Google accounts, such as personal and work.
 ---
 
 # Google Workspace via `gw`
